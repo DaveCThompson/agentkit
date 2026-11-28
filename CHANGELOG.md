@@ -1,5 +1,15 @@
 # Changelog
 
+## [2026-11-28] — Walk decisions, findings and user steps one item at a time
+
+- **`walk` item kinds**: `walk` now takes a list of decisions, review findings, steps the user must do, or explanation points, one item per turn. Each kind has its own shape and reply: a decision gets its options and a default, or says why none is clear; a finding gets a recommended `fix`, `decline` or `leave`; a user step waits for `done`, `stuck` or `skip`; a point keeps the old explanation behavior. Local, reversible defaults are listed once at the start and applied instead of being walked. An answer authorizes the local, reversible edit it selects; every other action follows `pattern-external-mutation.md` and `git-protocol.md` and waits for an explicit go-ahead. `walk` never does a user step for the user. The walk ends with a summary in the same turn as the last item or reply. The `/walk` workflow is now a plain command mapping.
+
+### Verification
+
+Fragment claims above retain their original scope. Combined-candidate verification remains pending with the assembly owner.
+
+KB consulted: retained in the fragments where supplied; no additional KB verification is claimed by assembly.
+
 ## [Unreleased] — 2026-09-22 — Make land deterministically reconcile and clean session worktrees
 
 ### Added
