@@ -1,6 +1,6 @@
 {
   "kitVersion": "1.2.0",
-  "compiledAt": "2026-09-22",
+  "compiledAt": "2026-11-28",
   "note": "COMPILED by kit-owned sync/adoption/inventory — never hand-edit (a hand edit here is itself drift; decision 28)",
   "entries": [
     {
@@ -3029,12 +3029,14 @@
       "type": "skill",
       "name": "walk",
       "tier": "core",
-      "sha256": "58d4e75121e3e0d7e93b0ad1e34159c49ae84b16628b2469edbd0ed38969782c",
+      "sha256": "e4c50b6d2ad150e4d311aaf8f8b9cf269632c3c4264397be48d49b7b60a373d0",
       "triggers": [
         "walk",
         "walkthrough",
         "one by one",
-        "step by step"
+        "step by step",
+        "walk the decisions",
+        "walk the findings"
       ],
       "appliesTo": null,
       "requiredTools": null,
@@ -3783,7 +3785,7 @@
       "type": "workflow",
       "name": "walk",
       "tier": "core",
-      "sha256": "2a8503da9ae75aa1f2c1b2d05102888ec2e0ce36efe897811f6a3bd21617cc1d",
+      "sha256": "71258af944e050ec70b046d0290a6ca41d5b0320b20efa9132e40977d481f213",
       "triggers": null,
       "appliesTo": null,
       "requiredTools": null,

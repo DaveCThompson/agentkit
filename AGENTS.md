@@ -96,7 +96,7 @@ delegating, so the restriction has to travel in the assignment text the parent w
 | `/tldr` | Give exactly three bullets summarizing the requested scope, each under ten words. |
 | `/todo` | List every known completed and outstanding session step as Markdown checkboxes. |
 | `/verify-pre-deploy` | Assess release readiness on the exact candidate with applicable proof and explicit pending gates. |
-| `/walk` | Walk through the selected explanation one point per user-controlled turn. |
+| `/walk` | Walk through the selected list one item per user-controlled turn. |
 | `/wrap-up` | Close out scoped local work with reusable proof and honest remaining state. |
 | `/writing-style` | Manage a project-local writing-style profile by initializing, adding samples, updating diagnostics, inspecting evidence, and approving or excluding sources. |
 <!-- <<< AGENTKIT WORKFLOWS <<< -->
